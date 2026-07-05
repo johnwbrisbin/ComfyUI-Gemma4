@@ -2,3 +2,4 @@ numpy
 torch
 Pillow
 modelscope
+compressed-tensors>=0.15.0
